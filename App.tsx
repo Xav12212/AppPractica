@@ -1,50 +1,40 @@
-
 import { View, Text, Button, Alert, StyleSheet } from 'react-native';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>EDUAPP</Text>
 
-      <Text style={styles.bienvenida}>
-        ¡Bienvenido a nuestra institución educativa
-      </Text>
+      <Text style={styles.titulo}>Mi agenda</Text>
+
+      <Text style={styles.nombre}>Mi nombre: Estudiante</Text>
 
       <Text style={styles.subtitulo}>Menú principal</Text>
 
       <Button
-        title="Oferta académica"
+        title="Clases"
         onPress={() =>
-          Alert.alert(
-            'Oferta académica',
-            'Aquí encontrarás nuestras carreras y programas de estudio.'
-          )
+          Alert.alert('Clases', 'Aquí puedes consultar tus clases y materias.')
         }
       />
 
       <View style={styles.espacio} />
 
       <Button
-        title="Horarios"
+        title="Actividades"
         onPress={() =>
-          Alert.alert(
-            'Horarios',
-            'Aquí encontrarás los horarios de clases.'
-          )
+          Alert.alert('Actividades', 'Aquí puedes revisar tus actividades pendientes.')
         }
       />
 
       <View style={styles.espacio} />
 
       <Button
-        title="Contacto"
+        title="Recordatorios"
         onPress={() =>
-          Alert.alert(
-            'Contacto',
-            'Puedes comunicarte con nuestra institución para más información.'
-          )
+          Alert.alert('Recordatorios', 'Aquí puedes consultar tus recordatorios importantes.')
         }
       />
+
     </View>
   );
 }
@@ -63,16 +53,15 @@ const styles = StyleSheet.create({
     color: '#154360',
     marginBottom: 20,
   },
-  bienvenida: {
-    fontSize: 18,
-    textAlign: 'center',
+  nombre: {
+    fontSize: 20,
+    color: '#2874A6',
     marginBottom: 30,
   },
   subtitulo: {
     fontSize: 22,
     fontWeight: 'bold',
     marginBottom: 20,
-    color: '#2874A6',
   },
   espacio: {
     height: 20,
